@@ -70,7 +70,8 @@ const communities = [
   },
   {
     name: "Dubai Marina",
-    description: "Providing apartment cleaning, villa cleaning, office cleaning, and recurring maid services for one of Dubai's busiest waterfront communities.",
+    description: "Apartment cleaning, villa cleaning, office cleaning, and recurring maid services for Dubai's waterfront communities — with a dedicated deep cleaning service for Dubai Marina towers and holiday homes.",
+    link: "/deep-cleaning-dubai-marina",
   },
   {
     name: "Palm Jumeirah",
@@ -338,6 +339,15 @@ export default function AreasWeServe() {
                       </span>
                     ))}
                   </div>
+                )}
+                {community.link && (
+                  <Link
+                    to={community.link}
+                    className="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-indigo-deep transition hover:text-indigo focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo focus-visible:ring-offset-4"
+                  >
+                    Deep cleaning in {community.name}
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </Link>
                 )}
               </motion.article>
             ))}

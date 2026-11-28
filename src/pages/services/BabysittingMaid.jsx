@@ -13,6 +13,7 @@ import {
 import { useCart } from "../../context/CartContext";
 import ServiceIntro from "../../components/ServiceIntro";
 import RelatedServices from "../../components/RelatedServices";
+import SeoContentSection from "../../components/SeoContentSection";
 import { Heart, ShieldCheck, Smile } from "lucide-react";
 
 export default function BabysittingMaid() {
@@ -241,6 +242,49 @@ export default function BabysittingMaid() {
           </div>
         </motion.div>
       </div>
+
+      <SeoContentSection
+        eyebrow="Babysitting and maid services combined"
+        title="Babysitting plus maid services — combined childcare and housekeeping in Dubai"
+        intro="For families with young children, the two jobs that never pause are the children and the house. Our combined babysitting and maid service covers both in one visit: a vetted babysitter caring for your children while a trained housemaid cleans — so you come home to happy kids and a clean home in the same hours."
+        paragraphs={[
+          "Most Dubai families with toddlers juggle exactly this trade-off every week: supervise the children or clean the house — rarely both, and never well. Hiring a nanny does not clean; hiring a maid does not watch children safely while she works. A combined service splits the two roles into the two professionals they actually are: childcare by a vetted, first-aid-trained babysitter, and housekeeping by a trained maid, in the same booking, at the same hours.",
+          "The combination suits weekday mornings when parents work from home, weekend afternoons after activities, school holiday weeks when the house runs double-speed, and the newborn months when feeding schedules and laundry mountains arrive together. Families with school-age children use it after school: homework supervised by the babysitter while the maid resets the kitchen, bedrooms and floors around the day."
+        ]}
+        subsections={[
+          {
+            heading: "How a combined visit works",
+            body: [
+              "A typical combined booking runs 3-6 hours. The babysitter engages the children — play, reading, meals and homework — in the safe areas you designate, while the maid works through the home's checklist room by room. Roles never blur: the babysitter is not responsible for cleaning, and the maid is not responsible for supervising children. Parents come home to children who have been cared for, not merely watched, and a house that has been properly cleaned — the outcome neither a lone nanny nor a lone maid can deliver."
+            ]
+          },
+          {
+            heading: "Pricing and booking for combined visits",
+            body: [
+              "Combined bookings are priced as the two services they are — babysitting hours and housekeeping hours at their respective rates, quoted together when you book, with no bundling mark-up. Most families start with a weekly or fortnightly slot and adjust hours as routines change. Book the same pair of professionals on a recurring schedule and they become genuinely fluent in your household — which bedtime works, which rooms matter most, where the art supplies live."
+            ]
+          },
+          {
+            heading: "When Dubai families book the combined service",
+            body: [
+              "The combination earns its keep at specific moments in the family calendar. During the newborn months, a babysitter experienced with infants can hold feedings and naps to schedule while the maid absorbs the laundry, sterilising and kitchen cycles that arrive with a new baby — parents get their first real rest since the hospital. School-holiday weeks reverse the pressure: children home all day means meals, crafts and messes at double speed, so childcare plus housekeeping in the same hours keeps the home from sliding. Work-from-home days are the third classic: parents take calls upstairs while downstairs the children are cared for and the house quietly resets around them. Even single afternoons — dentist appointments, visa renewals, weddings — become bookable without renegotiating who watches the children and who handles the house."
+            ]
+          },
+          {
+            heading: "Trust, vetting and how the two roles coordinate",
+            body: [
+              "Both professionals arrive together, are briefed on your household's written routine — bedtimes, allergies, screen rules, which rooms to prioritise — and coordinate directly with each other during the visit, so the babysitter is never asked to clean and the maid is never asked to supervise. As with all our staff, both pass identity and visa verification, reference checks and practical assessments before their first booking, and recurring families meet the same two faces week after week. You return to children who were cared for, a home that was properly cleaned, and a single predictable booking on your account — which is precisely the outcome this service exists to deliver."
+            ]
+          }
+        ]}
+        faqs={[
+          { q: "Do the babysitter and maid work at the same time?", a: "Yes — the babysitter cares for the children while the housemaid cleans other rooms in the same visit, so childcare and housekeeping happen together without either being compromised." },
+          { q: "Can we book just the combination for specific days?", a: "Yes — weekly, fortnightly or one-off. School-holiday weeks and the newborn months are the most-booked combined periods." },
+          { q: "Who supervises whom during the visit?", a: "Roles stay separate by design: the vetted babysitter handles childcare only, and the trained maid handles housekeeping only. You set the areas where each works." },
+          { q: "Is the combined service more expensive than booking separately?", a: "No — you pay the standard hourly rates for each service, quoted together in one booking, with no bundling premium." },
+          { q: "Can we add laundry or ironing to the maid's hours?", a: "Yes, laundry, folding and ironing can be included in the housekeeping hours when noted at booking." }
+        ]}
+      />
 
       <RelatedServices intro="Choose dedicated childcare when supervision is the priority, or book household cleaning without childcare duties." services={[
         { title: "Babysitting Services", description: "Arrange child-focused hourly, daytime, evening, weekend, hotel, or event care.", to: "/babysitting-services-dubai", linkText: "Visit babysitting services" },

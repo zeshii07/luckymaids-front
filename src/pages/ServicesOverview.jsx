@@ -24,6 +24,7 @@ import {
   UserRoundCheck,
 } from "lucide-react";
 import { ServiceIndex, PrimaryButton, Eyebrow } from "../components/primitives";
+import SeoContentSection from "../components/SeoContentSection";
 
 const canonicalServicePaths = {
   residential: "/residential-cleaning-services-dubai",
@@ -755,6 +756,67 @@ function UnknownService({ services }) {
 
       {/* Numbered editorial service directory — hover reveals image stage */}
       <section className="container mx-auto max-w-[1320px] px-6 pt-16 sm:px-8 sm:pt-20">
+      <SeoContentSection
+        eyebrow="Cleaning services in Dubai"
+        title="Every cleaning service your Dubai home or business needs"
+        intro="Byt Cleaning Services is a full-service cleaning company in Dubai: one team covering deep cleaning, maid services, home cleaning, commercial cleaning, sofa and carpet cleaning, move-out cleaning and babysitting — bookable individually or in any combination."
+        paragraphs={[
+          "Dubai households rarely need just one cleaning service. The same family books a deep clean each spring, a weekly maid for maintenance, sofa cleaning when the living room needs it, and a move-out clean at the end of a tenancy. Businesses need office cleaning plus periodic deep cleaning of carpets and washrooms. Because one cleaning company handles all of them, standards stay consistent — the same vetting, the same products, the same supervisors — and bundling services into single visits keeps the effective cost down.",
+          "Start with the service that matches your situation now, then combine: new-to-Dubai households typically begin with a deep clean and move to recurring maid service; families with children combine maids with our babysitting service; hosts of holiday homes use turnover cleans plus furniture cleaning; and tenants arrange move-out deep cleaning weeks before handover."
+        ]}
+        subsections={[
+          {
+            heading: "Deep cleaning services — the periodic reset",
+            body: [
+              "Professional deep cleaning in Dubai covers what regular cleaning cannot: inside kitchen appliances and cabinets, grout lines, wardrobes, skirting boards, window tracks, AC vents and behind furniture. It is booked before moving day, after renovations, before family events, and every 3-6 months as a seasonal reset. Deep cleaning in Dubai Marina and waterfront towers focuses extra on humidity-driven scale and mould; inland, dust removal dominates."
+            ]
+          },
+          {
+            heading: "Maid services and housekeeping — recurring maintenance",
+            body: [
+              "Hourly maids, part-time housemaids and full-day housekeeping keep homes clean week after week with the same trained housekeeper: kitchen, bathrooms, bedrooms, floors, laundry and ironing built into the visit. Most Dubai families choose weekly or fortnightly visits after an initial deep clean establishes the baseline."
+            ]
+          },
+          {
+            heading: "Sofa, carpet and furniture cleaning",
+            body: [
+              "Dubai's dust settles deepest into upholstery and carpets. Professional sofa cleaning, carpet shampooing, steam extraction, mattress sanitising and curtain cleaning restore furniture, extend its life and improve indoor air — particularly for allergy sufferers. Fabric and leather sofas each get their own method and products."
+            ]
+          },
+          {
+            heading: "Commercial and specialty cleaning services",
+            body: [
+              "Offices, retail units, restaurants, clinics and gyms across Dubai book daily or periodic commercial cleaning outside business hours, covering workstations, kitchenettes, washrooms and floors. Move-in and move-out cleaning restores properties to landlord handover standard to protect deposits, and vetted babysitting services cover hourly childcare for evenings, weekends and school holidays."
+            ]
+          },
+          {
+            heading: "Deep cleaning in Dubai Marina — our dedicated waterfront service",
+            body: [
+              "Dubai Marina deserves its own page, and it has one. The neighbourhood's sea air accelerates limescale and mould in bathrooms, promenade dust settles daily into window tracks and AC vents, and its short-let apartments need full turnover resets between every guest stay. Our dedicated deep cleaning service for Dubai Marina covers all of it — apartment deep cleans, holiday-home turnovers and handover-ready end-of-tenancy cleans for every tower along the water and the JBR beachfront."
+            ]
+          },
+          {
+            heading: "Choosing a cleaning company in Dubai you can trust",
+            body: [
+              "The cleaning market in Dubai is enormous, and standards vary just as widely. Three things separate a professional cleaning company from a listing: vetting (identity and visa verification, reference checks and practical assessments for every cleaner, maid and babysitter), transparency (a written price confirmed before the visit, with no post-hoc additions), and accountability (supervised teams, insured visits and repeat-clean support when something falls short). Byt Cleaning Services was built on those three principles, which is why families across Dubai book us for their homes, and businesses book us for their premises — and why our clients stay for years rather than switching between providers."
+            ]
+          },
+          {
+            heading: "Booking and scheduling — how it works",
+            body: [
+              "Every service follows the same three steps. Choose your service and hours on its page — the full price is calculated and confirmed before you commit. Add to cart and book online, or call and WhatsApp +971 55 373 0702 if you prefer to talk it through. Your cleaner or crew then arrives at the booked date with everything needed — professional products and equipment included — and works to the checklist agreed in your booking. Standard bookings are typically confirmed within 24 hours, and same-day service is often available for maids and house cleaning across Dubai."
+            ]
+          }
+        ]}
+        faqs={[
+          { q: "Can I book more than one cleaning service at once?", a: "Yes — most clients do. Deep cleaning plus sofa cleaning, or maid services plus babysitting, are the most common combinations, and bundling into a single visit reduces the effective cost of each." },
+          { q: "Which cleaning service should I book first?", a: "If the home has not been professionally cleaned in over six months, book a deep clean first, then keep it maintained with recurring maid visits. If it is already well maintained, start with maid service directly." },
+          { q: "Do you serve all areas of Dubai?", a: "Yes — every community from Dubai Marina and JBR to Downtown, Business Bay, JLT, JVC, Palm Jumeirah, Arabian Ranches, Dubai Hills, Al Barsha, Mirdif and beyond." },
+          { q: "Is there one cleaning company for home and office?", a: "Yes — we are structured for both: home cleaning and maid services for households, and commercial cleaning contracts for offices, retail and clinics." },
+          { q: "How fast can a cleaning service start?", a: "Standard bookings are typically confirmed within 24 hours, subject to crew availability in your area. Same-day service is often possible for maids and house cleaning — call or WhatsApp +971 55 373 0702 to check." }
+        ]}
+      />
+
         <ServiceIndex services={directoryServices} />
       </section>
 

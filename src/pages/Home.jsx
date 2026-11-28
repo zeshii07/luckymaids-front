@@ -423,7 +423,7 @@ export default function Home() {
           </Reveal>
         </SectionContainer>
 
-        {/* Section 9 — SEO content: keyword-rich overview for crawlers and LLMs */}
+                {/* Section 9 — SEO content: keyword-rich overview for crawlers and LLMs */}
         <SectionContainer tone="white" numeral={9}>
           <Reveal>
             <div className="mx-auto max-w-3xl">
@@ -447,17 +447,17 @@ export default function Home() {
                   throughout Dubai.
                 </p>
                 <p>
-                  Looking for maids in Dubai services you can rely on? Our maid
-                  service in Dubai covers hourly maids, part-time housemaids and
-                  regular housekeeping — background-checked, trained and
-                  supervised. We also specialise in carpet cleaning and sofa
-                  cleaning, using carpet shampooing and steam cleaning to lift
-                  deep dirt, dust and allergens from carpets, couches,
-                  mattresses and upholstery.
+                  Looking for maids in Dubai you can rely on? Our maid service
+                  covers hourly maids, part-time housemaids and regular
+                  housekeeping — background-checked, trained and supervised.
+                  We also specialise in carpet cleaning and sofa cleaning,
+                  using shampooing and steam cleaning to lift deep dirt, dust
+                  and allergens from carpets, couches, mattresses and
+                  upholstery.
                 </p>
                 <p>
-                  Moving home? Our move-in and move-out cleaning service
-                  gets apartments and villas handover-ready, with checklists
+                  Moving home? Our move-in and move-out cleaning service gets
+                  apartments and villas handover-ready, with checklists
                   tailored to Dubai landlord requirements. Businesses trust our
                   commercial cleaning services for offices, retail units and
                   clinics — including floor cleaning, glass cleaning and
@@ -474,7 +474,92 @@ export default function Home() {
           </Reveal>
         </SectionContainer>
 
-        {/* Section 10 — Final CTA: high-contrast conversion close */}
+        {/* Section 9b — SEO deep-dive: what professional cleaning in Dubai includes */}
+        <SectionContainer tone="paper" numeral={10}>
+          <Reveal>
+            <div className="mx-auto max-w-3xl space-y-4 text-base leading-relaxed text-ink-muted sm:text-lg">
+              <h2 className="font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
+                What professional cleaning services in Dubai include
+              </h2>
+              <p>
+                Dubai is one of the busiest cleaning markets in the world —
+                and one of the most demanding. Fine desert dust settles
+                through windows and balconies into carpets, sofas and AC
+                filters year-round, while coastal humidity from Dubai Marina
+                to JBR encourages scale in bathrooms and kitchens. That
+                combination is why professional cleaning services in Dubai
+                operate to higher standards than in most cities: homes here
+                need more than a weekly tidy, and the right cleaning company
+                needs to know exactly where dust, grease and mould collect
+                in Dubai apartments and villas.
+              </p>
+              <p>
+                Our cleaning services are built for those conditions. Deep
+                cleaning reaches inside kitchen appliances, grout lines,
+                wardrobes and AC vents — the areas daily cleaning never
+                touches. Maid services maintain that standard on a weekly or
+                fortnightly schedule with the same trained housekeeper. Sofa
+                cleaning and carpet cleaning revive furniture at the fibre
+                level with fabric-safe shampooing and steam extraction. And
+                move-out cleaning restores apartments and villas to
+                handover-ready condition, protecting tenants' deposits
+                against landlord deductions.
+              </p>
+
+              <div className="mt-8 grid gap-8 sm:grid-cols-2">
+                <div>
+                  <h3 className="font-display text-xl font-bold text-ink">
+                    Cleaning services for every Dubai property
+                  </h3>
+                  <p className="mt-3">
+                    Apartments in Marina towers, Business Bay high-rises and
+                    JLT blocks concentrate cleaning into hard-working
+                    kitchens, bathrooms and balconies. Villas across
+                    Arabian Ranches, Dubai Hills and the Palm add
+                    staircases, patios and scale — with longer visits or
+                    two-person crews. Offices and retail spaces book
+                    commercial cleaning outside business hours, and holiday
+                    homes book full turnover cleans between guests. One
+                    cleaning company covers every property type with the
+                    right crew for each.
+                  </p>
+                </div>
+                <div>
+                  <h3 className="font-display text-xl font-bold text-ink">
+                    How cleaning prices work in Dubai
+                  </h3>
+                  <p className="mt-3">
+                    Dubai cleaning services price by property size, scope
+                    and frequency. Deep cleaning for a studio apartment
+                    typically starts in the AED 350-550 range, one-bedroom
+                    apartments around AED 450-700, and villas higher by size
+                    — with maid services commonly AED 35-50 per hour across
+                    the market. We quote every service upfront: choose your
+                    property and hours and the full price is confirmed
+                    before you book, with no hidden fees added later.
+                  </p>
+                </div>
+              </div>
+
+              <h3 className="mt-10 font-display text-xl font-bold text-ink sm:text-2xl">
+                Serving every community across Dubai
+              </h3>
+              <p>
+                From Dubai Marina, JBR and Palm Jumeirah on the coast to
+                Downtown, Business Bay and JLT inland, and from family
+                communities like Arabian Ranches, Dubai Hills, JVC and
+                Mirdif to Silicon Oasis and Motor City — our cleaning teams
+                cover every area of Dubai. Deep cleaning in Dubai Marina has
+                its own dedicated service page for waterfront apartments and
+                holiday homes, and every service — maids, home cleaning,
+                commercial cleaning, furniture and move-out cleaning — is
+                bookable across all of Dubai.
+              </p>
+            </div>
+          </Reveal>
+        </SectionContainer>
+
+{/* Section 10 — Final CTA: high-contrast conversion close */}
         <section className="relative overflow-hidden bg-ink px-6 py-20 text-white sm:py-28">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(244,110,87,.26),transparent_42%),radial-gradient(circle_at_bottom_right,rgba(93,80,232,.22),transparent_40%)]" aria-hidden="true" />
           <div className="relative container mx-auto max-w-3xl text-center">

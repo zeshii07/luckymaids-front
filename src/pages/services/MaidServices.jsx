@@ -23,6 +23,7 @@ import {
 } from "lucide-react";
 import { useCart } from "../../context/CartContext";
 import RelatedServices from "../../components/RelatedServices";
+import SeoContentSection from "../../components/SeoContentSection";
 
 const HERO_IMAGE =
   "https://plus.unsplash.com/premium_photo-1677234147127-36046f5fbe78?auto=format&fit=crop&w=1800&q=85";
@@ -752,6 +753,57 @@ export default function MaidServices() {
           </div>
         </div>
       </section>
+
+      <SeoContentSection
+        eyebrow="Maid services in Dubai"
+        title="Maid services in Dubai — hourly, part-time and full housekeeping"
+        intro="Professional maid services in Dubai give you back your weekends without hiring full-time staff. Here is how hourly maids, part-time housemaids and recurring housekeeping work with Byt Cleaning Services, what tasks are included, and how maid service pricing in Dubai is structured."
+        paragraphs={[
+          "A maid service in Dubai is the simplest way to keep a busy home under control. Instead of a one-off clean that fades within a week, a regular housemaid maintains the same standard week after week — the same person, the same checklist, and a home that is genuinely ready for guests any evening. Our maids are background-checked, reference-verified and trained in our own cleaning standards before their first solo booking.",
+          "Dubai residents choose maid services for different rhythms. Hourly maids suit professionals who want a focused 2-4 hour visit — cleaning the kitchen, bathrooms and floors of an apartment before coming home from work. Part-time housemaids visit on fixed days two to five times a week and are the backbone of family homes with children. Full-day housekeeping covers villas, large apartments and households that also want laundry, ironing and tidying built into the visit.",
+          "Unlike informal hiring, a managed maid service means every visit is insured, supervised and replaceable — if your regular maid is unavailable, a trained substitute arrives, already briefed on your home's checklist."
+        ]}
+        subsections={[
+          {
+            heading: "What our maid services include",
+            body: [
+              "Every housekeeping visit follows a checklist you control. The standard scope for recurring maid services covers:"
+            ],
+            bullets: [
+              "Kitchen: washing dishes and loading the dishwasher, wiping counters, appliances and the sink, cleaning the stove, mopping the floor",
+              "Bathrooms: sanitising toilets, showers and sinks, polishing mirrors and taps, restocking essentials, mopping floors",
+              "Bedrooms and living areas: bed making and linen changes, dusting surfaces, vacuuming carpets, mopping hard floors, tidying and organising",
+              "Laundry and ironing: washing, drying, folding and ironing on request, included in full-day housekeeping",
+              "Extras: grocery unpacking, pet feeding and plant watering, balcony sweeping, inside-cabinet organisation"
+            ]
+          },
+          {
+            heading: "Hourly maid vs part-time housemaid vs full-time housekeeping",
+            body: [
+              "Hourly maid services in Dubai are booked per visit (typically 2-4 hours) and are ideal for apartments and focused tasks — you pay only for the hours you need, with no monthly commitment. Part-time maids visit on a fixed weekly schedule, which keeps standards consistent and suits families with children or pets. Full-day housekeeping is a complete household role: cleaning, laundry, ironing and daily tidying for villas and large homes. If you are deciding between them, start hourly, then move the same maid to a fixed schedule once she knows your home — most of our long-term clients did exactly that."
+            ]
+          },
+          {
+            heading: "How maid services in Dubai are priced",
+            body: [
+              "Dubai market rates for professional maids generally run around AED 35-50 per hour depending on the agency, the maid's experience and the frequency booked; daily and monthly plans reduce the effective hourly rate. With Byt Cleaning Services you see the full price before you confirm: choose your hours and frequency, and the booking shows the total with no agency fees or hidden charges added later. Recurring clients can adjust hours visit by visit — reduce hours during quiet weeks, add hours before Eid, Ramadan or family visits."
+            ]
+          },
+          {
+            heading: "Vetted, trained and insured maids — our hiring standard",
+            body: [
+              "Every maid on our roster passes a five-step process: identity and visa verification, reference checks with previous Dubai households, an in-person interview, a practical cleaning assessment, and supervised trial visits. Maids then train on our product-safe cleaning methods, hygiene separation rules for kitchens and bathrooms, and the discretion expected inside family homes. The result is housekeeping you never need to manage — just a clean home, week after week."
+            ]
+          }
+        ]}
+        faqs={[
+          { q: "Can I request the same maid every visit?", a: "Yes — recurring bookings keep the same housemaid whenever she is available, so she learns your home and preferences. If she is unavailable, we send a briefed substitute from our trained roster." },
+          { q: "Do your maids do laundry and ironing?", a: "Yes. Laundry, drying, folding and ironing are included in full-day housekeeping and can be added to hourly visits — just include them in your booking notes so we allocate enough hours." },
+          { q: "Can a maid help with cooking or childcare?", a: "Our maids focus on housekeeping. For childcare, our babysitting services provide vetted babysitters — and our combined babysitting and maid service covers both needs in one visit." },
+          { q: "Is there a minimum number of hours?", a: "Hourly maid services start from a short minimum visit per booking, and you can extend hours any time for larger homes or deeper tasks." },
+          { q: "Which areas of Dubai do your maid services cover?", a: "All Dubai communities including Dubai Marina, Downtown, Business Bay, JLT, JVC, Palm Jumeirah, Arabian Ranches, Dubai Hills and surrounding areas." }
+        ]}
+      />
 
       <RelatedServices intro="Choose a broader home-cleaning plan, or combine household help with childcare when your family needs both." services={[
         { title: "Residential Cleaning", description: "Explore structured cleaning for apartments, villas, and recurring household schedules.", to: "/residential-cleaning-services-dubai", linkText: "Visit residential cleaning" },

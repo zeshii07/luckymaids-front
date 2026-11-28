@@ -20,6 +20,7 @@ import {
 } from "lucide-react";
 import { useCart } from "../../context/CartContext";
 import RelatedServices from "../../components/RelatedServices";
+import SeoContentSection from "../../components/SeoContentSection";
 import { ProcessTimeline } from "../../components/primitives";
 
 // --- Pricing Data ---
@@ -543,6 +544,58 @@ export default function MoveInOut() {
           </div>
         </div>
       </section>
+
+      <SeoContentSection
+        eyebrow="Move-out cleaning in Dubai"
+        title="Move-in and move-out cleaning in Dubai — handover-ready, deposit-safe"
+        intro="Move-out cleaning in Dubai is not an ordinary clean: it is the difference between a full security deposit returned and a deduction letter from your landlord. Here is what end-of-tenancy cleaning must cover, what landlords and Ejari agents actually inspect, and how to time your booking."
+        paragraphs={[
+          "When a tenancy ends in Dubai, the handover inspection measures the property against its move-in condition. Landlords and agents check kitchen grease, bathroom scale, wardrobe interiors, AC filters, window tracks, balconies and the inside of appliances — precisely the areas daily cleaning never reaches. A dedicated move-out deep cleaning service restores them all to handover standard, documented and complete, so nothing is left for the inspector to deduct from your deposit.",
+          "Move-in cleaning is the mirror image: the clean you commission before your furniture arrives, so your family starts in a sanitised, dust-free home rather than on top of the previous tenant's residue. New properties are not exempt — completed handovers often carry construction dust, and lived-in apartments always carry the previous occupant's history.",
+          "Byt Cleaning Services runs dedicated end-of-tenancy crews across every Dubai community, working to landlord-checklist standards, with the option to repeat-clean any area an inspector flags — the safety net that informal cleaners cannot offer."
+        ]}
+        subsections={[
+          {
+            heading: "What move-out cleaning in Dubai must include",
+            body: [
+              "Landlord and Ejari inspection standards in Dubai are consistent enough that our move-out checklist is fixed rather than estimated."
+            ],
+            bullets: [
+              "Full kitchen deep cleaning: degreased cabinets inside and out, oven, hob, extractor and filters, fridge and freezer interiors emptied and cleaned, sink and drains descaled",
+              "Bathroom descaling and sanitisation: limescale removed from glass, tiles, taps and shower heads, grout cleaned, toilets sanitised inside and out",
+              "Bedrooms and storage: wardrobes and walk-ins cleaned inside and out, shelving, mirrors and light fittings dusted, floors vacuumed and mopped edge to edge",
+              "Throughout: skirting boards, door frames, switch plates, window tracks, sills and interior glass cleaned, AC vents and accessible filters dusted and washed",
+              "Balconies and utility areas: swept, washed and cleared of leaves and dust",
+              "Wall spot-cleaning of scuffs and marks where paint-safe, and full floor care from vacuuming to mopping and buffing"
+            ]
+          },
+          {
+            heading: "When to book your move-out clean — timing matters",
+            body: [
+              "Book the deep clean after your furniture is removed and before the handover inspection — ideally 1-2 days before the inspection date so dust has no time to resettle. Moving out mid-tenancy while furniture is still present halves the result: inspectors look behind and under what is still in the rooms. For move-in cleaning, schedule the clean the day before your belongings arrive, so your boxes land on freshly sanitised floors and your family sleeps the first night in a properly clean home."
+            ]
+          },
+          {
+            heading: "How move-out cleaning is priced in Dubai",
+            body: [
+              "End-of-tenancy cleaning is quoted on property size and condition, and as a Dubai market benchmark typically runs from around AED 350-550 for studios, AED 450-700 for one-bedroom apartments and higher for larger flats and villas — with the final figure depending on the provider, condition and add-ons such as carpet shampooing or balcony glass. Our quotes are confirmed before the visit; if your unit needs extra hours for heavy grease or scale, we tell you upfront rather than surprising you on the day. Repeat-clean support after the inspection is included in the service promise."
+            ]
+          },
+          {
+            heading: "Why tenants trust a professional handover clean",
+            body: [
+              "Deposit disputes in Dubai overwhelmingly cite cleaning: grease in the kitchen, scale in the bathrooms, dusty AC filters and dirty balconies. A documented professional clean counters every one of those claims — and costs a fraction of one month's deposit. Our move-out crews photograph completed work on request, giving you evidence to attach if an inspection is disputed. Real estate agents across Dubai Marina, Business Bay, Downtown and JLT see our standards weekly; a proper handover clean also accelerates the landlord's next letting, which is why some agents recommend professional end-of-tenancy cleaning by name."
+            ]
+          }
+        ]}
+        faqs={[
+          { q: "Is move-out cleaning the same as deep cleaning?", a: "It is deep cleaning plus a handover focus: the same room-by-room depth, checked specifically against the items landlords inspect — appliance interiors, wardrobe shelves, AC vents, window tracks and balconies." },
+          { q: "How long does a move-out clean take?", a: "Studios take 3-4 hours, one-bedroom apartments 4-6 hours, and villas 6-10 hours with a 2-3 person crew, depending on condition." },
+          { q: "What if the landlord flags an area after the clean?", a: "Tell us within the week and we return to re-clean flagged areas as part of the service promise — informal cleaners rarely offer this." },
+          { q: "Do you clean AC ducts as part of move-out cleaning?", a: "We dust and wash AC vents and accessible filters. Full AC duct deep cleaning is a specialist service we can arrange separately if your landlord requires it." },
+          { q: "Can you clean while the apartment is empty only?", a: "Yes — empty is ideal. Book after furniture removal and 1-2 days before your handover inspection for the best result." }
+        ]}
+      />
 
       <RelatedServices intro="Finish preparing the property with intensive detail work and specialist cleaning for furniture moving with you." services={[
         { title: "Deep Cleaning", description: "Add focused attention for stubborn buildup, fixtures, and hard-to-reach areas before handover.", to: "/deep-cleaning-services-dubai", linkText: "Visit deep cleaning" },

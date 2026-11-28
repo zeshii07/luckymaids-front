@@ -26,6 +26,7 @@ import {
 } from "lucide-react";
 import { useCart } from "../../context/CartContext";
 import RelatedServices from "../../components/RelatedServices";
+import SeoContentSection from "../../components/SeoContentSection";
 import { ProcessTimeline } from "../../components/primitives";
 
 const HERO_IMAGE =
@@ -701,6 +702,49 @@ export default function Furniture() {
           </div>
         </div>
       </section>
+
+      <SeoContentSection
+        eyebrow="Sofa and carpet cleaning in Dubai"
+        title="Sofa, carpet and upholstery cleaning in Dubai — methods, care and pricing"
+        intro="Your sofas, carpets and mattresses collect more dust, allergens and stains than any other surfaces in a Dubai home. Here is how professional sofa cleaning and carpet cleaning work, which method suits which fabric, and how often each item should be cleaned."
+        paragraphs={[
+          "Fabric furniture in Dubai works hard. Fine desert dust settles into sofa cushions and carpet fibres daily, air-conditioned interiors recycle that dust through the room, and humidity near the coast adds dampness that carpets and upholstery absorb. The result: sofas and carpets that look tired, smell musty and host allergens long before they look dirty. Professional sofa cleaning and carpet cleaning removes that build-up at the fibre level, extending furniture life and improving the air your family breathes.",
+          "Byt Cleaning Services cleans sofas, carpets, rugs, mattresses, curtains and dining chairs across Dubai using fabric-appropriate methods — steam cleaning, shampooing, dry foam cleaning and leather care. Every job starts by identifying the fabric and its care requirements, because the right method for a synthetic carpet is exactly the wrong one for a wool rug or a velvet sofa."
+        ]}
+        subsections={[
+          {
+            heading: "Sofa cleaning in Dubai — deep clean, stains and freshness",
+            body: [
+              "Sofa cleaning is the most-booked furniture service in Dubai — it is where families eat, relax and where guests sit. Professional sofa cleaning follows a sequence: full vacuum extraction of cushions, frame and crevices; treatment of stains with fabric-safe spot removers; hot-water extraction (steam) or dry-foam cleaning depending on the fabric; sanitisation of armrests and headrests where oils and germs concentrate; and fast drying so the sofa is usable the same day. Fabric sofa cleaning and leather sofa cleaning use different products entirely — leather is cleaned, conditioned and protected rather than washed."
+            ]
+          },
+          {
+            heading: "Carpet cleaning — shampoo, steam and stain removal",
+            body: [
+              "Carpet cleaning in Dubai comes in three levels. Routine maintenance vacuuming removes surface dust. Deep carpet shampooing lifts ground-in dirt and body oils from high-traffic areas like hallways and living rooms. Steam extraction — the deepest clean — flushes detergent and dissolved dirt out of the pile with hot water and extracts it with powerful vacuums, reviving flattened carpet and removing allergens. Stubborn carpet stains (coffee, tea, juice, pet accidents) are treated with targeted stain-removal chemistry before the full clean, and heavily worn rugs can be cleaned at your home or lifted for off-site cleaning."
+            ]
+          },
+          {
+            heading: "Mattress, curtain and dining-chair cleaning",
+            body: [
+              "Mattresses absorb sweat, skin cells and dust mites for the years they are slept on — professional mattress cleaning vacuum-extracts the interior dust, treats stains and sanitises the sleep surface, which matters enormously for allergy sufferers. Curtains collect the same desert dust as carpets but are often forgotten until they grey; in-situ curtain cleaning removes dust without taking curtains down. Dining chairs, office chairs and stool upholstery round out most furniture cleaning bookings. Bundling items into one visit reduces cost per piece — sofa plus carpet plus mattress is our most common combination."
+            ]
+          },
+          {
+            heading: "How often should furniture be professionally cleaned?",
+            body: [
+              "With Dubai's dust levels: carpets and rugs every 6-12 months (every 6 months in high-traffic homes), sofas every 6-12 months, mattresses every 6-12 months, and curtains every 12 months. Households with young children, pets or allergy sufferers should halve those intervals. Between professional cleans, weekly vacuuming of sofas and carpets — including under cushions — slows the build-up dramatically."
+            ]
+          }
+        ]}
+        faqs={[
+          { q: "How long does a sofa take to dry after cleaning?", a: "Steam-cleaned fabric sofas typically dry within 4-8 hours in Dubai's climate; we speed drying with air movers, and dry-foam methods leave furniture usable within a couple of hours." },
+          { q: "Can you remove all stains from carpets and sofas?", a: "Most food, drink and pet stains respond well to professional treatment, but set-in, bleached or dye-damaged marks may be permanent. We assess each stain honestly before treating it." },
+          { q: "Is steam cleaning safe for every fabric?", a: "No — some velvets, silks and untreated natural fibres require dry or low-moisture methods. Our cleaners identify the fabric first and choose the method it needs." },
+          { q: "Do you clean leather sofas?", a: "Yes. Leather is cleaned with pH-balanced leather cleaners and then conditioned to prevent cracking and drying in Dubai's air conditioning." },
+          { q: "Can I book sofa and carpet cleaning together?", a: "Yes, and it is cheaper per item — most clients bundle the sofa, carpets and often the mattress in a single visit." }
+        ]}
+      />
 
       <RelatedServices intro="Pair upholstery care with a thorough property clean so the rooms around your furniture feel equally renewed." services={[
         { title: "Deep Cleaning", description: "Give kitchens, bathrooms, floors, fixtures, and hard-to-reach areas detailed attention.", to: "/deep-cleaning-services-dubai", linkText: "Visit deep cleaning" },

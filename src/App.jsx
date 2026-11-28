@@ -42,6 +42,7 @@ import NotFound from "./pages/NotFound";
 // EAGER service pages
 import Residential from "./pages/services/Residential";
 import DeepCleaning from "./pages/services/DeepCleaning";
+import DeepCleaningMarina from "./pages/services/DeepCleaningMarina";
 import MoveInOut from "./pages/services/MoveInOut";
 import Commercial from "./pages/services/Commercial";
 import Furniture from "./pages/services/Furniture";
@@ -163,6 +164,11 @@ export default function App() {
                   <Route
                     path="/deep-cleaning-services-dubai"
                     element={<DeepCleaning />}
+                  />
+
+                  <Route
+                    path="/deep-cleaning-dubai-marina"
+                    element={<DeepCleaningMarina />}
                   />
 
                   <Route

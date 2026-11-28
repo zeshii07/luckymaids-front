@@ -23,6 +23,7 @@ import {
 } from "lucide-react";
 import { useCart } from "../../context/CartContext";
 import RelatedServices from "../../components/RelatedServices";
+import SeoContentSection from "../../components/SeoContentSection";
 
 const HERO_IMAGE =
   "https://images.unsplash.com/photo-1604881991720-f91add269bed?auto=format&fit=crop&w=1800&q=85";
@@ -801,7 +802,73 @@ export default function DeepCleaning() {
         </div>
       </section>
 
+      <SeoContentSection
+        eyebrow="Deep cleaning in Dubai"
+        title="Deep cleaning services in Dubai — what is included, room by room"
+        intro="Deep cleaning is the most thorough clean your home or office can get: a detailed, top-to-bottom service that reaches the areas daily cleaning never touches. Here is exactly what a professional deep clean with Byt Cleaning Services covers, how it is priced in Dubai, and how to prepare for your appointment."
+        paragraphs={[
+          "Deep cleaning services in Dubai go far beyond a quick tidy-up. While regular house cleaning keeps surfaces presentable, a professional deep clean dismantles grease, scale, dust and grime at the source: inside kitchen appliances, along grout lines, behind and under furniture, inside wardrobes, on skirting boards, ceiling corners, AC vents and window tracks. It is the service Dubai residents book before a move-out handover, after a renovation, before a family visit, or as a seasonal reset two to four times a year.",
+          "Dubai's climate makes deep cleaning more necessary than in most cities. Fine desert dust enters through windows and balconies and settles deep into carpets, sofas and AC filters, while coastal humidity — especially in waterfront communities like Dubai Marina and Jumeirah Beach Residence — encourages mould and mildew in bathrooms, kitchens and AC ducts. A scheduled deep cleaning service removes this build-up before it affects your family's health, your furniture's lifespan or your tenancy deposit.",
+          "Our deep cleaning teams work apartment by apartment, room by room, using professional-grade equipment and eco-friendly, family-safe products. Every appointment is led by a trained crew with a written checklist, so nothing is skipped and nothing is accidental."
+        ]}
+        subsections={[
+          {
+            heading: "What a professional deep clean includes — the full checklist",
+            body: [
+              "Byt deep cleaning covers every room in your property systematically. The checklist below is the standard scope we follow for apartments, villas and offices across Dubai."
+            ],
+            bullets: [
+              "Kitchen deep cleaning: degreasing of hobs, extractor hoods and filters, inside-and-out cleaning of cabinets, oven and microwave interior cleaning, fridge deep clean, countertop and backsplash descaling, sink and drain scrubbing",
+              "Bathroom deep cleaning: limescale removal from shower glass, tiles and taps, grout scrubbing and brightening, toilet sanitisation inside and out, mirror and vanity polishing, exhaust vent cleaning",
+              "Bedroom and living areas: dusting of high ceilings, cornices, light fittings and fans, cleaning inside and outside wardrobes, under-bed and under-furniture cleaning, upholstery vacuuming",
+              "Floors and details: skirting boards, door frames, switch plates, door tops, window tracks and sills, balcony sweeping and washing, interior glass cleaning",
+              "AC vents and filters: dusting and washing of accessible vents and grilles to reduce the dust that recirculates through your home",
+              "Carpets and rugs: full vacuum with edge and corner detail; optional carpet shampooing and steam cleaning can be added to any deep clean"
+            ]
+          },
+          {
+            heading: "Deep cleaning vs regular house cleaning — which one do you need?",
+            body: [
+              "Regular house cleaning is maintenance: vacuuming, mopping, dusting, kitchen and bathroom upkeep, typically weekly or fortnightly. Deep cleaning is restoration: it removes the accumulated grease, scale and dust that weekly cleaning cannot shift. Most Dubai homes combine the two — a deep clean once every three to six months, with regular maid visits in between. If your home has not been professionally cleaned in over six months, you are moving out, or you have completed renovation work, start with a deep clean before booking any recurring service."
+            ]
+          },
+          {
+            heading: "How much does deep cleaning cost in Dubai?",
+            body: [
+              "Deep cleaning in Dubai is priced by property size, condition and scope. As a market benchmark, typical Dubai rates run from roughly AED 350-550 for a studio apartment deep clean, AED 450-700 for a one-bedroom, AED 700-900 for a two-bedroom, and higher for villas, with final quotes depending on the provider, crew size and hours booked. Byt Cleaning Services quotes every deep clean upfront after you select your property type and cleaning hours — no hidden fees, no surprises on the day. Add-ons such as carpet shampooing, sofa steam cleaning or balcony glass cleaning are quoted separately so you only pay for what your home actually needs."
+            ]
+          },
+          {
+            heading: "How to prepare for your deep cleaning appointment",
+            body: [
+              "A little preparation makes your deep clean faster and more effective. You do not need to pre-clean anything — that is our job — but these steps help the team reach every surface."
+            ],
+            bullets: [
+              "Clear floors of toys, clothing and clutter so the team can vacuum and mop edge to edge",
+              "Empty the fridge and freezer if you would like the interiors deep cleaned",
+              "Unlock or provide access to rooms, balconies and the utility area",
+              "Secure valuables, jewellery and documents away, as with any service visit",
+              "Let us know in advance about pets, fragile items or areas you would like us to prioritise"
+            ]
+          },
+          {
+            heading: "Deep cleaning for apartments, villas, offices and Airbnbs",
+            body: [
+              "Apartments in towers across Dubai Marina, Business Bay, JLT and Downtown benefit most from kitchen and bathroom deep cleaning, AC vent dusting and balcony washing, where dust and humidity collect fastest. Villas in communities like Arabian Ranches, Dubai Hills and Jumeirah add staircases, maid's rooms, patios and larger floor areas to the scope. Offices and retail spaces book deep cleaning overnight or on weekends, focusing on high-touch surfaces, kitchenettes and washrooms. Short-term rental hosts use our deep cleaning service between guest stays to keep five-star review scores — linens fresh, bathrooms descaled and every corner photo-ready."
+            ]
+          }
+        ]}
+        faqs={[
+          { q: "How long does a deep cleaning service take?", a: "A studio deep clean typically takes 3-4 hours with one cleaner, a one-bedroom around 4-5 hours, and villas are usually completed by a 2-3 person crew within 6-8 hours. You can add extra hours when booking if you know your property needs more time." },
+          { q: "Do I need to be home during the deep clean?", a: "No. Most clients hand over keys or arrange building access and go to work. We complete the agreed checklist and send photos of the finished clean on request." },
+          { q: "What cleaning products do you use?", a: "We use professional-grade, eco-friendly products that are safe for children and pets. If you prefer specific products in your home, leave them out and the team will use them." },
+          { q: "How often should a Dubai home be deep cleaned?", a: "Every 3-6 months for most homes, or immediately after renovations, before handovers, before events, and at the change of seasons when dust and humidity peak." },
+          { q: "Do you offer deep cleaning in my area of Dubai?", a: "Yes — we cover all Dubai communities, with dedicated deep cleaning coverage in Dubai Marina, Downtown, Business Bay, JBR, Palm Jumeirah and every surrounding area." }
+        ]}
+      />
+
       <RelatedServices intro="Complete your detailed clean with specialist fabric care or an empty-property service." services={[
+        { title: "Deep Cleaning Dubai Marina", description: "Dedicated deep cleaning for Marina towers and holiday homes — apartment deep cleans, turnovers and handovers.", to: "/deep-cleaning-dubai-marina", linkText: "See Marina deep cleaning" },
         { title: "Furniture Cleaning", description: "Refresh sofas, mattresses, carpets, and other upholstered surfaces after your deep clean.", to: "/furniture-cleaning-dubai", linkText: "Visit furniture cleaning" },
         { title: "Move-In & Move-Out Cleaning", description: "Prepare an empty home for handover, a new tenant, or your arrival.", to: "/move-in-move-out-cleaning-dubai", linkText: "Visit move-in and move-out cleaning" },
       ]} />

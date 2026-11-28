@@ -3,6 +3,7 @@ import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import RelatedServices from "../../components/RelatedServices";
+import SeoContentSection from "../../components/SeoContentSection";
 import {
   ArrowLeft,
   ArrowRight,
@@ -797,6 +798,57 @@ export default function Residential() {
           </div>
         </div>
       </section>
+
+      <SeoContentSection
+        eyebrow="Home cleaning services in Dubai"
+        title="Home cleaning services in Dubai — apartments, villas and holiday homes"
+        intro="Professional home cleaning in Dubai gives you a genuinely clean home on a schedule that fits your life — weekly, fortnightly, monthly or one-off. Here is what house cleaning services include, how apartment and villa cleaning differ, and how to choose a cleaning frequency that actually works."
+        paragraphs={[
+          "Home cleaning services in Dubai exist because time is the city's scarcest resource. Between long commutes, work hours and family life, most residents clean in fragments — a quick vacuum on Friday, a bathroom wipe on Saturday — while dust, humidity and daily traffic quietly accumulate. A professional house cleaning service resets that balance: trained cleaners working to a fixed checklist leave every room properly clean in a single visit, on a schedule you set once and then stop thinking about.",
+          "Apartment cleaning and villa cleaning differ more than size. Apartments concentrate work in kitchens and bathrooms, with dust settling fastest on window tracks, AC vents and balconies. Villas add staircases, maid's rooms, patios, gardens-adjacent entrances and far more floor area — usually needing a longer visit or a two-person crew. Holiday homes and short-term rentals need a third mode: full turnover cleans between guests, with linen-ready bedrooms and photo-ready presentation.",
+          "Byt Cleaning Services covers all three: recurring house cleaning on weekly or fortnightly schedules, one-off home cleaning for deep resets and events, and turnover cleaning for holiday-home hosts who need five-star consistency."
+        ]}
+        subsections={[
+          {
+            heading: "What a home cleaning visit includes",
+            body: [
+              "Every house cleaning visit follows your checklist. The standard scope covers:"
+            ],
+            bullets: [
+              "Kitchen: counters and appliances wiped, sink and stovetop cleaned, floors mopped, dishes handled when arranged",
+              "Bathrooms: toilets, showers and sinks sanitised, mirrors and taps polished, floors mopped",
+              "Bedrooms: beds made and linens changed on request, surfaces dusted, floors vacuumed and mopped",
+              "Living areas: dusting of surfaces and electronics, upholstery vacuuming, carpets vacuumed, hard floors mopped",
+              "Details: skirting boards, switch plates, mirrors, interior glass and AC vents dusted; balconies swept"
+            ]
+          },
+          {
+            heading: "Weekly, fortnightly or monthly — choosing your frequency",
+            body: [
+              "Weekly cleaning suits family homes with children or pets, and any household that wants a perpetually guest-ready home — the most common choice in Dubai's family communities. Fortnightightly (bi-weekly) cleaning is the sweet spot for most apartments: thorough maintenance at half the monthly cost of weekly visits. Monthly works for smaller apartments, couples and homes cleaned in between by residents themselves. Dubai's dust being what it is, most clients start fortnightly and shift to weekly once they see how quickly dust returns between visits."
+            ]
+          },
+          {
+            heading: "Apartment cleaning across Dubai's towers",
+            body: [
+              "Apartment living defines Dubai: Marina towers, Business Bay high-rises, JLT and JVC blocks, Downtown residences. Tower living concentrates cleaning into compact, hard-working spaces: grease-prone kitchens, scale-prone bathrooms, window tracks and AC vents that collect dust year-round, and balconies facing constant dust. Our apartment cleaning visits are built for exactly this — detailed work in compact spaces, with the same maid returning on schedule so she knows where your home's trouble spots are."
+            ]
+          },
+          {
+            heading: "Villa cleaning across Dubai's communities",
+            body: [
+              "Villas in Arabian Ranches, Dubai Hills, Springs, Meadows, JVC townhouses and the Palm add scale: multiple bedrooms, stairs, maid's rooms, patios, garages and more bathrooms than any apartment. Villa cleaning visits run longer or use two cleaners, and families usually combine recurring house cleaning with periodic deep cleaning and carpet or sofa cleaning to keep the larger footprint under control."
+            ]
+          }
+        ]}
+        faqs={[
+          { q: "Do I need to provide cleaning products or equipment?", a: "No. Our cleaners arrive with professional-grade, eco-friendly products and equipment; if you prefer specific products in your home, simply leave them out." },
+          { q: "Can I get the same cleaner every visit?", a: "Yes — recurring bookings are assigned a regular cleaner so standards stay consistent, with a briefed backup if she is unavailable." },
+          { q: "What is the difference between home cleaning and deep cleaning?", a: "Home cleaning is recurring maintenance of surfaces and floors; deep cleaning is the periodic reset that reaches inside appliances, grout, wardrobes and AC vents. Most homes combine both — deep cleaning 2-4 times a year, house cleaning in between." },
+          { q: "Can you handle laundry and ironing during home cleaning?", a: "Yes, laundry, folding and ironing can be added to any visit — include it in your booking notes so we allocate sufficient hours." },
+          { q: "Do you clean holiday homes and Airbnb apartments?", a: "Yes — full turnover cleans between guests, with bedrooms reset to hotel standard and bathrooms descaled and sanitised for every new check-in." }
+        ]}
+      />
 
       <RelatedServices intro="Add occasional intensive cleaning to your home routine, or arrange flexible ongoing household help." services={[
         { title: "Deep Cleaning", description: "Target built-up dirt and hard-to-reach areas with a detailed top-to-bottom service.", to: "/deep-cleaning-services-dubai", linkText: "Visit deep cleaning" },

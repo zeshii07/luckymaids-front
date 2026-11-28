@@ -25,6 +25,7 @@ import {
 } from "lucide-react";
 import { useCart } from "../../context/CartContext";
 import RelatedServices from "../../components/RelatedServices";
+import SeoContentSection from "../../components/SeoContentSection";
 import { ProcessTimeline } from "../../components/primitives";
 
 const HERO_IMAGE =
@@ -322,6 +323,51 @@ export default function Babysitting() {
           </div>
         </div>
       </section>
+
+      <SeoContentSection
+        eyebrow="Babysitting services in Dubai"
+        title="Babysitting services in Dubai — vetted, trained hourly childcare"
+        intro="Occasional childcare in Dubai needs to be trustworthy, flexible and genuinely safe. Here is how professional babysitting services in Dubai work, what vetted babysitters actually do during a booking, and how to choose childcare support you can rely on."
+        paragraphs={[
+          "Babysitting services in Dubai fill the gap between full-time nannies and family help: vetted, trained babysitters who care for your children for a few hours — an evening out, a work event, school runs and afternoons, regular weekends or the odd emergency. Instead of relying on neighbours or unverified listings, a managed babysitting service gives you a checked, referenced, trained adult at your door at the time you booked, every time.",
+          "Expatriate and local families in Dubai use babysitters for predictable moments: date nights, weddings and business dinners, travel days when parents fly separately, school holidays when parents still work, and newborn support while a parent rests. Some families book the same trusted babysitter weekly until she becomes part of the household's routine; others use the service occasionally and always get the same vetting standard.",
+          "Every Byt babysitter is background-checked, reference-verified, first-aid trained and experienced with the age group she is booked for — infants, toddlers, school-age children or all three."
+        ]}
+        subsections={[
+          {
+            heading: "What a babysitter does during a booking",
+            body: [
+              "A professional babysitter's job is engagement plus safety, not just presence."
+            ],
+            bullets: [
+              "Active play and age-appropriate games, reading and creative activities rather than screen time by default",
+              "Meal and snack times: warming or preparing agreed food, feeding routines and clean-up",
+              "Bedtime routines: bath supervision, pyjamas, bedtime stories and sleep-time consistency",
+              "Homework supervision for school-age children during afternoon and evening bookings",
+              "Safety throughout: constant supervision, no visitors, and agreed boundaries on outings and screen time"
+            ]
+          },
+          {
+            heading: "How babysitting in Dubai is vetted and priced",
+            body: [
+              "Babysitting in Dubai is typically charged by the hour, with market rates commonly in the AED 35-60 per hour range depending on the agency, the sitter's experience and the number of children; bookings carry a minimum visit length, and infant care or late-night bookings are priced higher. Before any booking, Byt babysitters pass identity and visa verification, reference checks with previous families, first-aid training and supervised trial visits — so the hourly rate reflects a professional, not a listing. You see the full price when booking, with no agency surprises added afterward."
+            ]
+          },
+          {
+            heading: "Booking tips from experienced Dubai parents",
+            body: [
+              "Book your first session while you are at home — a play-date style introduction lets your children meet the babysitter with you present, which makes every later booking easier. Share routines in writing: bedtimes, meal times, allergies, screen rules and emergency contacts. For babies, book sitters with infant experience specifically. And book early for peak seasons — December events, Eid and school holidays fill Dubai's babysitting calendars weeks in advance."
+            ]
+          }
+        ]}
+        faqs={[
+          { q: "Are your babysitters first-aid trained?", a: "Yes — first-aid training is part of our vetting and induction, and sitters are briefed on your emergency contacts, your building's exit points and your paediatrician details at booking." },
+          { q: "Can the babysitter handle bedtime alone?", a: "Yes. Bedtime routines — bath, pyjamas, stories and sleep — are a standard part of evening babysitting, following the routine you set out in your booking notes." },
+          { q: "Can we book the same babysitter regularly?", a: "Yes — recurring bookings keep the same sitter wherever her schedule allows, which children generally prefer and parents definitely do." },
+          { q: "Do you provide babysitters for infants?", a: "Yes, with sitters experienced specifically in infant care. Bookings for babies under one year are matched to those sitters, and we recommend meeting her first while you are home." },
+          { q: "How far in advance should we book?", a: "Book 2-3 days ahead for regular evenings, and 1-2 weeks ahead for events, school holidays and the December and Eid peak seasons." }
+        ]}
+      />
 
       <RelatedServices intro="If your household needs more than childcare alone, explore combined family support or flexible cleaning help." services={[
         { title: "Babysitting Maid Services", description: "Combine attentive childcare with agreed light housekeeping tasks for practical family support.", to: "/babysitting-maid-services-dubai", linkText: "Visit babysitting maid services" },

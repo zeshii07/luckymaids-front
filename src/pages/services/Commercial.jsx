@@ -29,6 +29,7 @@ import {
 } from "lucide-react";
 import { useCart } from "../../context/CartContext";
 import RelatedServices from "../../components/RelatedServices";
+import SeoContentSection from "../../components/SeoContentSection";
 
 // --- Data Arrays ---
 const businessTypes = ["Corporate Offices", "Small Offices", "Large Office Buildings", "Co-working Spaces", "Retail Shops", "Shopping Centres", "Restaurants", "Cafés", "Hotels", "Clinics", "Medical Centres", "Schools", "Nurseries", "Gyms", "Fitness Centres", "Salons", "Spas", "Warehouses", "Showrooms", "Commercial Buildings", "Property Management Companies", "Shared Building Areas"];
@@ -587,6 +588,57 @@ export default function Commercial() {
           </div>
         </div>
       </section>
+
+      <SeoContentSection
+        eyebrow="Commercial cleaning in Dubai"
+        title="Commercial cleaning services in Dubai — offices, retail and business premises"
+        intro="A clean workplace is a productive workplace — and in Dubai's competitive business environment it is also part of your brand. Here is how commercial cleaning services work with Byt Cleaning Services, what office cleaning contracts include, and how Dubai businesses keep premises spotless without lifting a finger."
+        paragraphs={[
+          "Commercial cleaning services in Dubai cover the daily and periodic cleaning of offices, retail stores, restaurants, clinics, gyms, salons, showrooms and warehouses. Unlike home cleaning, commercial cleaning works around your business hours — early mornings, evenings or overnight — so your team walks into a fresh premises every working day and your customers never see the cleaning happen.",
+          "Dubai businesses face a specific set of cleaning challenges: fine dust that settles visibly on retail shelving and office surfaces within days, high foot traffic in malls and business towers, and strict hygiene expectations from customers, landlords and authorities. A professional commercial cleaning company works to written scope and standards so the same level of clean is delivered every single visit, not just the first one.",
+          "Byt Cleaning Services builds each commercial cleaning plan around your premises, your opening hours and your compliance needs, from a single weekly deep clean for a small office to daily cleaning contracts for multi-floor business premises."
+        ]}
+        subsections={[
+          {
+            heading: "Office cleaning services in Dubai",
+            body: [
+              "Office cleaning is the core of our commercial work. Daily or alternate-day office cleaning covers workstations and meeting rooms, kitchenettes and washrooms, reception and waiting areas, and all floors — plus the periodic deep cleaning that desks, carpets and upholstery need on a rotating schedule."
+            ],
+            bullets: [
+              "Workstations, desks and high-touch points: phones, keyboards, door handles, light switches",
+              "Meeting rooms and reception: dusting, glass, furniture care, waiting-area refresh",
+              "Kitchenettes and pantries: appliance cleaning, counters, sinks, fridge rotations",
+              "Washrooms: sanitisation, consumables restocking, floor care, descaling",
+              "Floors and stairwells: vacuuming, mopping, periodic floor buffing and carpet shampooing"
+            ]
+          },
+          {
+            heading: "Retail, restaurant and clinic cleaning",
+            body: [
+              "Retail stores and showrooms need dust-controlled cleaning that keeps displays spotless and glass streak-free — in Dubai's dusty climate that means frequent, detailed work, not a quick mop. Restaurants and food businesses need kitchen-focused degreasing, floor care and washroom hygiene that support food-safety standards. Clinics, salons and gyms require disinfection-led cleaning of high-touch surfaces, treatment areas and changing facilities. We scope each of these premises individually, because a one-size-fits-all plan is exactly what fails."
+            ]
+          },
+          {
+            heading: "Daily, weekly and one-off commercial cleaning contracts",
+            body: [
+              "Most Dubai businesses choose one of three structures. Daily cleaning suits offices above roughly 20 staff, restaurants and clinics — a fixed crew, a fixed scope, before opening or after closing. Alternate-day or weekly cleaning fits smaller offices, boutiques and showrooms. One-off deep cleaning covers post-renovation cleaning, pre-handover cleaning of new premises, and seasonal deep cleans such as before Ramadan, Eid or peak trading season. Contract pricing is quoted per visit after a free site assessment, and you can adjust frequency as your team grows."
+            ]
+          },
+          {
+            heading: "Why Dubai businesses outsource cleaning",
+            body: [
+              "In-house cleaning staff mean visas, sponsorships, HR admin, supervision and equipment — a full management burden. A managed commercial cleaning service delivers the same clean with none of it: trained, supervised crews, professional equipment and products, insurance coverage, and replacement cleaners whenever someone is unavailable, all for a predictable per-visit cost. That is why the majority of Dubai offices and retail businesses — from Business Bay towers to JLT and Al Quoz units — run on outsourced cleaning contracts."
+            ]
+          }
+        ]}
+        faqs={[
+          { q: "Can you clean our office outside business hours?", a: "Yes. Most commercial cleaning is scheduled before opening, after closing or overnight, so your team and customers never see the cleaning in progress." },
+          { q: "Do you supply the cleaning products and equipment?", a: "Yes — professional-grade products, machines and consumables are included in commercial cleaning contracts. We use eco-friendly products by default." },
+          { q: "How is commercial cleaning priced in Dubai?", a: "Per visit, based on premises size, frequency and scope. After a free site assessment we provide a written quote with no hidden charges; daily contracts bring the per-visit cost down." },
+          { q: "Do you clean small offices and single units?", a: "Yes — from single-room offices and boutiques to multi-floor premises, with weekly or bi-weekly visits for smaller spaces." },
+          { q: "Are your commercial cleaning staff trained and insured?", a: "Yes. All commercial cleaners are vetted, trained to our commercial standards and covered by our insurance while on your premises." }
+        ]}
+      />
 
       <RelatedServices intro="Support a cleaner workplace with periodic detail cleaning and care for high-use upholstered furniture." services={[
         { title: "Deep Cleaning", description: "Schedule intensive cleaning for neglected areas, seasonal refreshes, or detailed hygiene needs.", to: "/deep-cleaning-services-dubai", linkText: "Visit deep cleaning" },
