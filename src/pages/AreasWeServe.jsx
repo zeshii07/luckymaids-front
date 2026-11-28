@@ -196,12 +196,11 @@ export default function AreasWeServe() {
   return (
     <main className="min-h-screen overflow-hidden bg-white pb-20 pt-16 sm:pt-20">
       <Helmet>
-        <title>Cleaning Services Across Dubai | Areas We Serve | Byt Cleaning Services</title>
+        <title>Cleaning Services Across All Areas of Dubai | Byt</title>
         <meta
           name="description"
-          content="Byt Cleaning Services provides professional cleaning services across Dubai, including apartments, villas, offices, retail stores, and commercial properties. Check service availability in your area today."
+          content="Deep cleaning, maid services and home cleaning services across every area of Dubai — apartments, villas and offices. Check your area today."
         />
-        <link rel="canonical" href="https://lucky-crystal.infinityfree.me/areas-we-serve/" />
       </Helmet>
 
       <section className="relative isolate overflow-hidden bg-ink">

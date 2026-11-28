@@ -92,6 +92,13 @@ const ease = [0.22, 1, 0.36, 1];
 const inputClass =
   "w-full rounded-xl border border-[var(--line)] bg-white px-4 py-3.5 text-ink outline-none transition placeholder:text-ink-muted hover:border-[var(--line)] focus:border-indigo focus:ring-4 focus:ring-indigo-soft disabled:cursor-not-allowed disabled:bg-paper";
 
+// Facebook "f" logo (lucide-react 1.x has no brand icons) — inline SVG.
+const FacebookIcon = ({ className }) => (
+  <svg className={className} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.5 1.3-3.5 3.6V11H8.3v3h2.5v7h2.7z" />
+  </svg>
+);
+
 export default function Contact() {
   const [status, setStatus] = useState("idle");
   const [error, setError] = useState(null);
@@ -160,10 +167,10 @@ export default function Contact() {
   return (
     <main className="min-h-screen overflow-hidden bg-white text-ink">
       <Helmet>
-        <title>Contact Byt Cleaning Services | Cleaning Services Dubai</title>
+        <title>Contact Cleaning Company Dubai | Byt Cleaning Services</title>
         <meta
           name="description"
-          content="Contact Byt Cleaning Services to book professional cleaning services in Dubai. Request a free quote for deep cleaning, maid services, commercial cleaning, and more."
+          content="Contact Byt Cleaning Services — top cleaning agency in Dubai for deep cleaning, maid services, carpet & sofa cleaning. Call or WhatsApp today."
         />
       </Helmet>
 
@@ -219,6 +226,13 @@ export default function Contact() {
                   href: "mailto:bytalhryacleaning@gmail.com",
                 },
                 {
+                  icon: FacebookIcon,
+                  label: "Facebook",
+                  value: "Byt Cleaning Services",
+                  href: "https://www.facebook.com/profile.php?id=61554714815573",
+                  external: true,
+                },
+                {
                   icon: Clock,
                   label: "Business Hours",
                   value: "Daily, 8:00 AM – 8:00 PM",
@@ -252,6 +266,25 @@ export default function Contact() {
                 </div>
               ))}
             </div>
+
+            {/* Google Business Profile / map location */}
+            <a
+              href="https://maps.app.goo.gl/23vYHUNGNGah5Wjz5"
+              target="_blank"
+              rel="noreferrer"
+              className="mt-3 flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.07] p-4 backdrop-blur-sm transition hover:border-mint/40 hover:bg-white/[0.12] sm:p-5"
+            >
+              <MapPin className="h-6 w-6 flex-none text-mint" aria-hidden="true" />
+              <span>
+                <span className="block text-xs font-semibold uppercase tracking-wider text-mint">
+                  Find us on Google Maps
+                </span>
+                <span className="mt-1 block text-sm font-semibold text-white">
+                  Byt Cleaning Services — Google Business Profile
+                </span>
+              </span>
+              <ArrowRight className="ml-auto h-4 w-4 flex-none text-mint" aria-hidden="true" />
+            </a>
           </motion.div>
         </div>
       </section>

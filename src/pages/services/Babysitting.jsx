@@ -184,8 +184,8 @@ export default function Babysitting() {
   return (
     <div className="min-h-screen overflow-hidden bg-white pb-28 pt-20">
       <Helmet>
-        <title>Babysitting Services Dubai | Hourly Childcare Support</title>
-        <meta name="description" content="Book babysitting services in Dubai for hourly, daytime, evening, weekend, hotel, and event childcare. Request support matched to your family’s schedule and needs." />
+        <title>Babysitting Services in Dubai | Byt Cleaning</title>
+        <meta name="description" content="Babysitting services in Dubai with vetted, trained babysitters — hourly childcare support for families. Book a trusted babysitter in Dubai today." />
       </Helmet>
 
       <section className="relative isolate min-h-[650px] overflow-hidden bg-indigo-50">

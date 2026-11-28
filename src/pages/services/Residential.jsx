@@ -276,10 +276,10 @@ export default function Residential() {
   return (
     <main className="min-h-screen overflow-hidden bg-white pb-24 pt-20">
       <Helmet>
-        <title>Residential Cleaning Services Dubai | Apartment & Villa Cleaning</title>
+        <title>Residential Cleaning Services Dubai | Byt</title>
         <meta
           name="description"
-          content="Professional residential cleaning services in Dubai for apartments, villas, townhouses, and family homes. Book routine cleaning, deep cleaning, move-in/move-out cleaning, and housekeeping tailored to your schedule."
+          content="Residential and home cleaning services in Dubai for apartments and villas — regular house cleaning by trusted Dubai home cleaners."
         />
       </Helmet>
 

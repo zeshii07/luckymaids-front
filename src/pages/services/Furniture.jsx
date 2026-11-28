@@ -356,10 +356,10 @@ export default function Furniture() {
   return (
     <div className="min-h-screen overflow-hidden bg-white pb-28 pt-20">
       <Helmet>
-        <title>Furniture Cleaning Dubai | Sofa, Mattress & Upholstery</title>
+        <title>Sofa & Carpet Cleaning Dubai | Byt Cleaning</title>
         <meta
           name="description"
-          content="Book professional furniture cleaning services in Dubai for sofas, mattresses, chairs, carpets, curtains, and upholstery. Advanced stain, dust, odor, and fabric cleaning for homes and businesses."
+          content="Sofa cleaning and furniture cleaning in Dubai — carpet cleaning, couch cleaning, mattress and upholstery steam cleaning by professional Dubai cleaners."
         />
       </Helmet>
 

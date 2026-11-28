@@ -43,7 +43,7 @@ export default function Checkout() {
 
   return (
     <main className="min-h-screen bg-gradient-to-b from-paper via-white to-indigo-soft pb-24 pt-28">
-      <Helmet><title>Checkout | Byt Cleaning Services</title><meta name="description" content="Complete your Byt Cleaning Services booking securely online." /></Helmet>
+      <Helmet><title>Checkout | Byt Cleaning Services Dubai</title><meta name="description" content="Complete your Byt Cleaning Services booking securely online — deep cleaning, maid services and home cleaning services in Dubai." /></Helmet>
       <div className="container mx-auto max-w-6xl px-4 sm:px-6">
         <Link to="/services" className="inline-flex items-center gap-2 text-sm font-semibold text-ink-muted hover:text-indigo-deep"><ArrowLeft className="h-4 w-4" /> Continue shopping</Link>
         <motion.header {...reveal} className="my-8"><div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end"><div><span className="inline-flex items-center gap-2 rounded-full border border-indigo/30 bg-white px-4 py-2 text-sm font-semibold text-indigo-deep"><Lock className="h-4 w-4" /> Secure booking</span><h1 className="mt-4 text-4xl font-display font-bold text-ink">Complete your booking</h1><p className="mt-3 text-ink-muted">Add your contact details and preferred service time.</p></div><div className="rounded-2xl bg-white px-5 py-3 text-sm shadow-sm ring-1 ring-[var(--line)]"><span className="text-ink-muted">{cartItems.length} item{cartItems.length > 1 ? 's' : ''}</span><strong className="ml-3 text-indigo-deep">{cartTotal} AED</strong></div></div></motion.header>

@@ -34,7 +34,7 @@ export default function WhyChooseUs() {
         >
           <img 
             src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-            alt="Professional Maid Cleaning" 
+            alt="Professional maid cleaning services in Dubai by Byt Cleaning Services" 
             className="rounded-3xl shadow-2xl w-full h-[500px] object-cover"
           />
           <div className="absolute -bottom-8 -right-8 bg-indigo text-white p-8 rounded-3xl shadow-xl hidden md:block">

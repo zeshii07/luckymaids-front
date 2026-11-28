@@ -194,30 +194,45 @@ const areasServed = [
 
 const faqs = [
   {
-    q: "What cleaning services do you provide?",
-    a: "We offer deep cleaning, maid services, residential cleaning, commercial cleaning, furniture cleaning, move-in and move-out cleaning, plus babysitting services.",
+    q: "What cleaning services in Dubai do you provide?",
+    a: "As a full-service cleaning company in Dubai we offer deep cleaning services, maid services, home cleaning services, house cleaning services, commercial cleaning, carpet cleaning, sofa cleaning, furniture cleaning, move-in and move-out cleaning, plus babysitting services.",
   },
   {
-    q: "Can I book a one-time cleaning?",
-    a: "Yes. One-time appointments are available for many services, depending on your location, preferred date and the required scope.",
+    q: "Can I book a one-time deep cleaning in Dubai?",
+    a: "Yes. One-time deep cleaning appointments are available across Dubai, depending on your location, preferred date and the required scope.",
   },
   {
-    q: "Do you offer recurring maid services?",
-    a: "Yes. Weekly, bi-weekly and monthly arrangements can be discussed based on your household needs and availability.",
+    q: "Do you offer recurring maid services in Dubai?",
+    a: "Yes. Our maid service in Dubai can be scheduled weekly, bi-weekly or monthly. We match vetted maids in Dubai to your household needs and availability.",
   },
   {
     q: "Do you clean offices and commercial spaces?",
-    a: "Yes. We support offices, retail spaces, clinics, salons, gyms and other commercial premises with flexible cleaning plans.",
+    a: "Yes. Our commercial cleaning services cover offices, retail spaces, clinics, salons, gyms and other business premises across Dubai with flexible cleaning plans.",
   },
   {
-    q: "Which areas of Dubai do you cover?",
-    a: "We serve many residential and commercial communities across Dubai. Contact our team to confirm availability for your exact location.",
+    q: "Which areas of Dubai do your cleaning services cover?",
+    a: "We provide cleaning services across all areas of Dubai — apartments, villas, offices and commercial communities. Contact our team to confirm availability for your exact location.",
   },
   {
-    q: "How can I request a quotation?",
-    a: "Send us your property type, preferred service, location and ideal schedule. We will recommend a suitable option and explain the next steps.",
+    q: "How can I request a cleaning quote in Dubai?",
+    a: "Send us your property type, preferred service, location and ideal schedule through our quote form, WhatsApp or phone. We will recommend a suitable cleaning option and explain the next steps.",
   },
 ];
+
+// FAQPage structured data (rich-results eligible) matching the FAQ accordion
+// above — keeps schema and visible content in sync.
+const FAQ_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: f.a,
+    },
+  })),
+};
 
 export default function Home() {
   // Map services into the ServiceIndex shape.
@@ -233,13 +248,12 @@ export default function Home() {
   return (
     <>
       <Helmet>
-        <title>
-          Professional Cleaning &amp; Maid Services in Dubai | Byt Cleaning Services
-        </title>
+        <title>Cleaning Services in Dubai | Deep Cleaning & Maids</title>
         <meta
           name="description"
-          content="Trusted deep cleaning, maid services and professional home or commercial cleaning solutions across Dubai. Request a quote today."
+          content="Looking for cleaning services in Dubai? Deep cleaning services, maid services, carpet & sofa cleaning by Byt. Book maids in Dubai today!"
         />
+        <script type="application/ld+json">{JSON.stringify(FAQ_SCHEMA)}</script>
       </Helmet>
 
       <main className="overflow-hidden bg-paper text-ink">
@@ -409,7 +423,58 @@ export default function Home() {
           </Reveal>
         </SectionContainer>
 
-        {/* Section 9 — Final CTA: high-contrast conversion close */}
+        {/* Section 9 — SEO content: keyword-rich overview for crawlers and LLMs */}
+        <SectionContainer tone="white" numeral={9}>
+          <Reveal>
+            <div className="mx-auto max-w-3xl">
+              <Eyebrow tone="coral">
+                <span className="inline-flex items-center gap-2">
+                  <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+                  Why Dubai chooses Byt
+                </span>
+              </Eyebrow>
+              <h2 className="mt-4 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
+                Professional cleaning services in Dubai, done right the first time
+              </h2>
+              <div className="mt-6 space-y-4 text-base leading-relaxed text-ink-muted">
+                <p>
+                  Byt Cleaning Services is a trusted cleaning company in Dubai
+                  delivering deep cleaning services, maid services and home
+                  cleaning services across every area of the city. From a
+                  one-time deep clean to weekly housekeeping, our vetted,
+                  trained cleaners bring professional-grade equipment and
+                  eco-friendly products to apartments, villas and offices
+                  throughout Dubai.
+                </p>
+                <p>
+                  Looking for maids in Dubai services you can rely on? Our maid
+                  service in Dubai covers hourly maids, part-time housemaids and
+                  regular housekeeping — background-checked, trained and
+                  supervised. We also specialise in carpet cleaning and sofa
+                  cleaning, using carpet shampooing and steam cleaning to lift
+                  deep dirt, dust and allergens from carpets, couches,
+                  mattresses and upholstery.
+                </p>
+                <p>
+                  Moving home? Our move-in and move-out cleaning service
+                  gets apartments and villas handover-ready, with checklists
+                  tailored to Dubai landlord requirements. Businesses trust our
+                  commercial cleaning services for offices, retail units and
+                  clinics — including floor cleaning, glass cleaning and
+                  high-touch disinfection.
+                </p>
+                <p>
+                  Every booking starts with a free, transparent quotation.
+                  Call or WhatsApp +971 55 373 0702, or request a quote
+                  online — and see why homes and businesses across Dubai
+                  call Byt their cleaning agency of choice.
+                </p>
+              </div>
+            </div>
+          </Reveal>
+        </SectionContainer>
+
+        {/* Section 10 — Final CTA: high-contrast conversion close */}
         <section className="relative overflow-hidden bg-ink px-6 py-20 text-white sm:py-28">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(244,110,87,.26),transparent_42%),radial-gradient(circle_at_bottom_right,rgba(93,80,232,.22),transparent_40%)]" aria-hidden="true" />
           <div className="relative container mx-auto max-w-3xl text-center">

@@ -1,10 +1,10 @@
 import { Helmet } from "react-helmet-async";
 import { useLocation } from "react-router-dom";
 
-const SITE_URL = "https://lucky-crystal.infinityfree.me";
+const SITE_URL = "https://bytcleaners.wuaze.com";
 const SITE_NAME = "Byt Cleaning Services";
 const DEFAULT_DESCRIPTION =
-  "Byt Cleaning Services offers professional residential, deep, commercial, furniture, move-in/move-out, and maid cleaning services across Dubai. Book online or request a free quote today.";
+  "Trusted cleaning company in Dubai offering deep cleaning services, maid services, carpet cleaning, sofa cleaning and home cleaning services across Dubai. Book maids in Dubai today!";
 
 // Pages that should never be indexed (transactional / private flows).
 const noIndexPaths = new Set(["/checkout", "/booking-confirmation"]);
@@ -23,6 +23,10 @@ const ORG_SCHEMA = {
       email: "bytalhryacleaning@gmail.com",
       telephone: "+971553730702",
       areaServed: { "@type": "City", name: "Dubai" },
+      sameAs: [
+        "https://www.facebook.com/profile.php?id=61554714815573",
+        "https://maps.app.goo.gl/23vYHUNGNGah5Wjz5",
+      ],
     },
     {
       "@type": "WebSite",
@@ -49,6 +53,9 @@ export default function RouteSeo() {
     <Helmet>
       <meta name="description" content={DEFAULT_DESCRIPTION} />
       <link rel="canonical" href={canonicalUrl} />
+      {/* Single-language site: declare en + x-default to satisfy hreflang checks */}
+      <link rel="alternate" hrefLang="en" href={canonicalUrl} />
+      <link rel="alternate" hrefLang="x-default" href={canonicalUrl} />
       <meta
         name="robots"
         content={isNoIndex ? "noindex, follow" : "index, follow"}

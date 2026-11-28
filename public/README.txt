@@ -16,4 +16,4 @@ Optional:
 
 Paste index-head-snippet.html inside the <head> of the root index.html.
 
-Replace https://lucky-crystal.infinityfree.me if your final domain is different.
+Replace https://bytcleaners.wuaze.com if your final domain is different.

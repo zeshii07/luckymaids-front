@@ -425,10 +425,10 @@ export default function Quote() {
   return (
     <main className="relative min-h-screen overflow-hidden bg-gradient-to-br from-violet-soft via-paper to-mint-soft pt-24 pb-20">
       <Helmet>
-        <title>Get a Free Cleaning Quote in Dubai | Byt Cleaning Services</title>
+        <title>Free Cleaning Quote in Dubai | Byt Cleaning Services</title>
         <meta
           name="description"
-          content="Get an instant, free quote for residential, deep, commercial, or custom cleaning in Dubai. Transparent pricing, no hidden fees."
+          content="Get a free cleaning quote in Dubai for deep cleaning services, maid service, carpet cleaning or home cleaning. No hidden fees, ever."
         />
       </Helmet>
 

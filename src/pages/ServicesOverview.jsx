@@ -362,7 +362,7 @@ export default function ServiceDetail() {
   return (
     <div className="min-h-screen overflow-hidden bg-white pb-24 pt-20">
       <Helmet>
-        <title>{service.title} Dubai | Byt Cleaning Services</title>
+        <title>{`${service.title} Dubai | Byt Cleaning Services`}</title>
         <meta
           name="description"
           content={`${service.shortIntro} Explore what is included and request a booking or personalized quotation from Byt Cleaning Services.`}
@@ -674,7 +674,7 @@ function ServiceCard({ service, active, index, reducedMotion }) {
       <div className="relative h-52 overflow-hidden">
         <img
           src={service.image}
-          alt=""
+          alt={`${service.title} — cleaning services in Dubai`}
           loading="lazy"
           decoding="async"
           className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
@@ -730,8 +730,8 @@ function UnknownService({ services }) {
   return (
     <div className="min-h-screen bg-paper pb-20 pt-28 text-ink sm:pt-32">
       <Helmet>
-        <title>Cleaning Services Dubai | Byt Cleaning Services</title>
-        <meta name="description" content="Explore residential, deep, commercial, furniture, maid, move-in and move-out, and babysitting services across Dubai." />
+        <title>Cleaning Services in Dubai — Full Directory | Byt</title>
+        <meta name="description" content="Explore cleaning services in Dubai — deep cleaning, carpet cleaning, sofa cleaning, maid services and commercial cleaning. Compare and book online." />
       </Helmet>
 
       <section className="container mx-auto max-w-[1320px] px-6 sm:px-8">

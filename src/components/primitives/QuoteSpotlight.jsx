@@ -51,7 +51,7 @@ export default function QuoteSpotlight({ quotes = [], className = "" }) {
                 {current.image && (
                   <img
                     src={current.image}
-                    alt=""
+                    alt={`${current.title} cleaning service in Dubai`}
                     className="h-12 w-12 rounded-full object-cover"
                     loading="lazy"
                   />

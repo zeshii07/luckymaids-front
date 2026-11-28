@@ -180,12 +180,11 @@ export default function Pricing() {
   return (
     <main className="min-h-screen overflow-hidden bg-white pb-24 pt-20">
       <Helmet>
-        <title>Cleaning Service Prices Dubai | Byt Cleaning Services</title>
+        <title>Cleaning Service Prices in Dubai | Byt Cleaning</title>
         <meta
           name="description"
-          content="Learn how cleaning service prices are calculated at Byt Cleaning Services. Request a personalized quotation for residential, commercial, deep cleaning, maid services, and more."
+          content="Transparent cleaning service prices in Dubai: deep cleaning rates, maid hourly rates, carpet and sofa cleaning prices. Get a free quote today."
         />
-        <link rel="canonical" href="https://lucky-crystal.infinityfree.me/pricing/" />
       </Helmet>
 
       <section className="relative isolate overflow-hidden bg-ink">

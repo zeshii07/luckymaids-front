@@ -31,7 +31,7 @@ export default function Hero() {
       <div className="absolute inset-0 -z-20 overflow-hidden">
         <img
           src={cleanerImg}
-          alt=""
+          alt="Professional cleaner from Byt Cleaning Services offering home cleaning services in Dubai"
           aria-hidden="true"
           fetchPriority="high"
           decoding="async"
@@ -73,7 +73,7 @@ export default function Hero() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.08 }}
               >
-                Sparkling clean homes,
+                Professional cleaning services
               </motion.span>
               <motion.span
                 className="block text-indigo"
@@ -81,14 +81,14 @@ export default function Hero() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
               >
-                effortlessly delivered.
+                in Dubai, delivered right.
               </motion.span>
             </h1>
 
             <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-ink-muted sm:mt-5 sm:text-lg sm:leading-relaxed lg:mx-0">
-              Byt Cleaning Services transforms apartments, villas and offices
-              across Dubai into pristine, comfortable spaces — so you can focus
-              on what matters most.
+              Byt Cleaning Services delivers deep cleaning, maid services and
+              home cleaning services across Dubai — apartments, villas and
+              offices made pristine, so you can focus on what matters most.
             </p>
 
             <div className="mt-6 flex flex-col items-stretch gap-3 sm:mt-7 sm:flex-row sm:items-center sm:gap-4">

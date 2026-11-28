@@ -20,7 +20,7 @@ import {
   findRelatedPosts,
 } from "../utils/blogLoader";
 
-const SITE_URL = "https://lucky-crystal.infinityfree.me";
+const SITE_URL = "https://bytcleaners.wuaze.com";
 const FALLBACK_IMAGE =
   "https://images.unsplash.com/photo-1758272421751-963195322eaa?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fGNsZWFuaW5nJTIwbGFkeXxlbnwwfHwwfHx8MA%3D%3D";
 
@@ -208,7 +208,6 @@ export default function BlogPostPage() {
       <Helmet>
         <title>{metaTitle}</title>
         <meta name="description" content={metaDescription} />
-        <link rel="canonical" href={canonicalUrl} />
 
         <meta property="og:type" content="article" />
         <meta property="og:site_name" content="Byt Cleaning Services" />
@@ -376,7 +375,7 @@ export default function BlogPostPage() {
                     img: ({ src, alt, ...props }) => (
                       <img
                         src={src || FALLBACK_IMAGE}
-                        alt={alt || ""}
+                        alt={alt || post.title}
                         loading="lazy"
                         decoding="async"
                         onError={(event) => {

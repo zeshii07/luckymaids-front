@@ -455,10 +455,10 @@ export default function DeepCleaning() {
   return (
     <main className="min-h-screen overflow-hidden bg-white pt-20 text-ink">
       <Helmet>
-        <title>Deep Cleaning Services Dubai | Byt Cleaning Services</title>
+        <title>Deep Cleaning Services Dubai | Byt Cleaning</title>
         <meta
           name="description"
-          content="Book professional deep cleaning in Dubai for apartments, villas, offices, and commercial properties. View packages and choose a convenient service option."
+          content="Professional deep cleaning services in Dubai — kitchen, bathroom, carpet and grout deep clean for homes and offices. Book deep cleaning in Dubai from AED 35/hr."
         />
         <link rel="preconnect" href="https://images.unsplash.com" />
       </Helmet>
@@ -673,6 +673,7 @@ export default function DeepCleaning() {
             {[
               {
                 image: RESIDENTIAL_IMAGE,
+                imgAlt: "Residential deep cleaning services in Dubai for apartments and villas",
                 icon: Home,
                 title: "Residential deep cleaning",
                 desc: "For apartments, villas, townhouses, studios, and occupied or vacant homes.",
@@ -680,12 +681,13 @@ export default function DeepCleaning() {
               },
               {
                 image: COMMERCIAL_IMAGE,
+                imgAlt: "Commercial deep cleaning services in Dubai for offices and retail",
                 icon: Building2,
                 title: "Commercial deep cleaning",
                 desc: "For offices, retail spaces, restaurants, clinics, gyms, and other business environments.",
                 points: ["Workspaces and reception areas", "High-touch surfaces", "Shared facilities and floors"],
               },
-            ].map(({ image, icon: Icon, title, desc, points }) => (
+            ].map(({ image, icon: Icon, title, desc, points, imgAlt }) => (
               <motion.article
                 key={title}
                 variants={sectionReveal}
@@ -695,7 +697,7 @@ export default function DeepCleaning() {
                 transition={{ duration: 0.5 }}
                 className="group relative min-h-[460px] overflow-hidden rounded-[2rem] border border-white/10"
               >
-                <img src={image} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105" />
+                <img src={image} alt={imgAlt} loading="lazy" className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105" />
                 <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/75 to-ink/10" />
                 <div className="absolute inset-x-0 bottom-0 p-7 sm:p-9">
                   <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-white/20 bg-white/10 backdrop-blur-md">

@@ -17,7 +17,7 @@ export default function Confirmation() {
 
   return (
     <div className="pt-32 pb-20 bg-gradient-to-b from-indigo-soft to-white min-h-screen flex items-center">
-      <Helmet><title>Booking Confirmed | Byt Cleaning Services</title></Helmet>
+      <Helmet><title>Booking Confirmed | Byt Cleaning Services Dubai</title><meta name="description" content="Your cleaning service booking in Dubai is confirmed. Our team will arrive on time for your deep cleaning or maid service appointment." /></Helmet>
       
       <div className="container mx-auto px-6 max-w-2xl text-center">
         <motion.div

@@ -92,14 +92,10 @@ export default function BlogPage() {
   return (
     <>
       <Helmet>
-        <title>Cleaning Tips and Guides Dubai | Byt Cleaning Services</title>
+        <title>Cleaning Tips & Guides for Dubai Homes | Byt Blog</title>
         <meta
           name="description"
-          content="Read practical cleaning tips, deep-cleaning guides, maid-service advice, checklists, and Dubai home-care articles."
-        />
-        <link
-          rel="canonical"
-          href="https://lucky-crystal.infinityfree.me/blog/"
+          content="Cleaning tips and Dubai home-care guides from Byt Cleaning — deep cleaning checklists, maid service advice, carpet and sofa cleaning how-tos."
         />
       </Helmet>
 

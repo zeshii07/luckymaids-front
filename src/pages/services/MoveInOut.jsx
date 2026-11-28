@@ -180,10 +180,10 @@ export default function MoveInOut() {
   return (
     <div className="min-h-screen overflow-hidden bg-white pb-28 pt-20">
       <Helmet>
-        <title>Move-In & Move-Out Cleaning Dubai | Professional Cleaners</title>
+        <title>Move-In & Move-Out Cleaning Dubai | Byt</title>
         <meta
           name="description"
-          content="Book professional move-in and move-out cleaning services in Dubai for apartments, villas, and rental properties. Detailed kitchen, bathroom, cabinet, window, and floor cleaning for a fresh move or property handover."
+          content="Move-in and move-out cleaning services in Dubai — handover-ready deep cleaning for apartments and villas. Book our cleaning company today."
         />
       </Helmet>
 

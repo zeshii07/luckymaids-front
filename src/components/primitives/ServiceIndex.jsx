@@ -47,7 +47,7 @@ export default function ServiceIndex({ services = [], className = "" }) {
                 {service.image && (
                   <img
                     src={service.image}
-                    alt=""
+                    alt={`${service.name} cleaning service in Dubai`}
                     aria-hidden="true"
                     loading="lazy"
                     className="h-14 w-14 shrink-0 rounded-xl object-cover sm:hidden"

@@ -182,10 +182,10 @@ export default function Commercial() {
   return (
     <main className="min-h-screen overflow-hidden bg-white pb-28 pt-20">
       <Helmet>
-        <title>Commercial Cleaning Services Dubai | Office & Business Cleaning</title>
+        <title>Commercial Cleaning Services Dubai | Byt</title>
         <meta
           name="description"
-          content="Professional commercial cleaning services in Dubai for offices, retail stores, clinics, schools, warehouses, restaurants, hotels, gyms, and business premises."
+          content="Commercial cleaning services in Dubai for offices and retail — floor cleaning, glass cleaning and daily office cleaning contracts."
         />
       </Helmet>
 

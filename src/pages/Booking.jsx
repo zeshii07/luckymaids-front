@@ -184,8 +184,8 @@ export default function Booking() {
   return (
     <main className="relative min-h-screen overflow-hidden bg-gradient-to-br from-coral-soft via-paper to-violet-soft pb-24 pt-24">
       <Helmet>
-        <title>Book Cleaning Services in Dubai | Byt Cleaning Services</title>
-        <meta name="description" content="Book your professional cleaning service in Dubai instantly. Residential, deep, commercial, and custom cleaning available. Schedule online today!" />
+        <title>Book Cleaning Services in Dubai | Byt Cleaning</title>
+        <meta name="description" content="Book cleaning services in Dubai online — schedule maids for deep cleaning or house cleaning in minutes. Same-day slots across Dubai." />
       </Helmet>
 
       {/* Ambient blobs */}

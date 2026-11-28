@@ -290,10 +290,10 @@ export default function MaidServices() {
   return (
     <div className="min-h-screen overflow-hidden bg-white pb-28 pt-20">
       <Helmet>
-        <title>Maid Services Dubai | Hourly & Part-Time Cleaners</title>
+        <title>Maid Services Dubai | Hourly & Part-Time | Byt</title>
         <meta
           name="description"
-          content="Book professional maid services in Dubai for hourly, part-time, weekly, and recurring home cleaning. Flexible housekeeping for apartments and villas, with or without cleaning materials."
+          content="Professional maid services in Dubai — hourly maids, part-time housemaids and housekeeping for homes and offices. Book trusted maids in Dubai services today."
         />
       </Helmet>
 

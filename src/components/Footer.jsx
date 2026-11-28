@@ -11,6 +11,13 @@ import {
   Sparkles,
 } from "lucide-react";
 
+// Facebook "f" logo (lucide-react 1.x has no brand icons) — inline SVG.
+const FacebookIcon = ({ className }) => (
+  <svg className={className} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.5 1.3-3.5 3.6V11H8.3v3h2.5v7h2.7z" />
+  </svg>
+);
+
 const quickLinks = [
   { name: "Home", path: "/" },
   { name: "About Us", path: "/about-us" },
@@ -30,8 +37,19 @@ const serviceLinks = [
   { name: "Babysitting Services", path: "/babysitting-services-dubai" },
 ];
 
-// Add verified business profile URLs here when they are available.
-const socialLinks = [];
+// Verified business profile URLs (Google Business Profile + Facebook page).
+const socialLinks = [
+  {
+    name: "Byt Cleaning Services on Facebook",
+    href: "https://www.facebook.com/profile.php?id=61554714815573",
+    icon: FacebookIcon,
+  },
+  {
+    name: "Byt Cleaning Services on Google Maps",
+    href: "https://maps.app.goo.gl/23vYHUNGNGah5Wjz5",
+    icon: MapPin,
+  },
+];
 
 export default function Footer() {
   const year = new Date().getFullYear();

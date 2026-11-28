@@ -15,8 +15,8 @@ export default function NotFound() {
   return (
     <>
       <Helmet>
-        <title>Page not found | Byt Cleaning Services</title>
-        <meta name="description" content="The page you were looking for could not be found. Return to the homepage or explore our cleaning services across Dubai." />
+        <title>Page Not Found | Byt Cleaning Services Dubai</title>
+        <meta name="description" content="The page you requested was not found. Explore our cleaning services in Dubai — deep cleaning, maid services, carpet and sofa cleaning." />
         <meta name="robots" content="noindex, follow" />
       </Helmet>
 

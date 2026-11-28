@@ -51,12 +51,10 @@ export default function BabysittingMaid() {
   return (
     <div className="pt-20 pb-32 bg-white min-h-screen">
       <Helmet>
-        <title>
-          Babysitting & Maid Services in Dubai | Byt Cleaning Services
-        </title>
+        <title>Babysitting & Maid Services Dubai | Childcare + Housekeeping</title>
         <meta
           name="description"
-          content="Trusted babysitters and maids in Dubai. Background-checked, reliable, and caring. Childcare, light housekeeping, and school runs. Book a sitter today!"
+          content="Combined babysitting and maid services in Dubai — childcare plus house cleaning services for busy families. Book our Dubai cleaning agency today."
         />
       </Helmet>
 

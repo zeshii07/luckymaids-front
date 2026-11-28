@@ -116,10 +116,10 @@ export default function About() {
   return (
     <main className="min-h-screen overflow-hidden bg-white text-ink">
       <Helmet>
-        <title>About Byt Cleaning Services | Trusted Cleaning Services Dubai</title>
+        <title>About Our Cleaning Company in Dubai | Byt Cleaning Services</title>
         <meta
           name="description"
-          content="Byt Cleaning Services provides reliable, flexible, and customer-focused residential and commercial cleaning services in Dubai. Learn more about our mission and values."
+          content="Byt Cleaning Services — a trusted cleaning company in Dubai delivering deep cleaning, maid services and home cleaning with vetted housekeepers."
         />
       </Helmet>
 
