@@ -34,6 +34,7 @@ import Checkout from "./pages/Checkout";
 import Confirmation from "./pages/Confirmation";
 import ServicesOverview from "./pages/ServicesOverview";
 import AreasWeServe from "./pages/AreasWeServe";
+import SitemapPage from "./pages/SitemapPage";
 import Pricing from "./pages/Pricing";
 import BlogPage from "./pages/BlogPage";
 import BlogPostPage from "./pages/BlogPostPage";
@@ -121,6 +122,11 @@ export default function App() {
                   <Route
                     path="/areas-we-serve"
                     element={<AreasWeServe />}
+                  />
+
+                  <Route
+                    path="/sitemap"
+                    element={<SitemapPage />}
                   />
 
                   <Route

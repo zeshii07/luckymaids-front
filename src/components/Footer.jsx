@@ -244,6 +244,12 @@ export default function Footer() {
               >
                 Support
               </Link>
+              <Link
+                to="/sitemap"
+                className="transition hover:text-mint"
+              >
+                Sitemap
+              </Link>
             </div>
           </div>
         </div>
