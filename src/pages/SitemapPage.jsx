@@ -66,8 +66,8 @@ export default function SitemapPage() {
           name="description"
           content="Full sitemap of Byt Cleaning Services Dubai — every cleaning service page, blog article, area and booking link in one place. Find what you need fast."
         />
-        <link rel="canonical" href="https://bytcleaners.wuaze.com/sitemap/" />
-        <meta name="robots" content="index, follow" />
+        {/* canonical + robots come from RouteSeo.jsx (injected on every
+            route) — no duplicate tag here */}
       </Helmet>
 
       <section className="container mx-auto max-w-5xl px-5 sm:px-6">

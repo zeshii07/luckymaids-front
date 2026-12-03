@@ -373,12 +373,12 @@ export default function App() {
                   <Route path="/terms" element={<Navigate to="/contact-us" replace />} />
 
                   {/* ======================================================
-                      FALLBACK
-                  ====================================================== */}
-
+                      FALLBACK — unknown URLs redirect to Home (SEO: no
+                      soft-404s, no indexed 404 pages; user request 2026-11)
+                  ======================================================= */}
                   <Route
                     path="*"
-                    element={<NotFound />}
+                    element={<Navigate to="/" replace />}
                   />
                 </Routes>
               </LazyErrorBoundary>

@@ -1,20 +1,34 @@
 # ============================================================================
 # Byt Cleaning Services — Apache config (InfinityFree / cPanel hosting)
+#
+# Redirect strategy (SEO-optimized, fewest hops — this host is intermittently
+# flaky, so every extra redirect is another failure point for crawlers):
+#   1) http -> https            (single 301 hop; verified working on live host)
+#   2) /index.html -> /          (removes the duplicate-home URL)
+#   3) SPA fallback             (unknown paths serve index.html; the React
+#                                Router catch-all then redirects unknown URLs
+#                                to Home — no soft-404s, no indexed 404 pages)
+# NO trailing-slash redirect: /about-us and /about-us/ are consolidated by the
+# <link rel="canonical"> (trailing-slash form) that RouteSeo.jsx injects on
+# every page — Google honors canonicals, so no server redirect is needed.
 # ============================================================================
 
-# --- Force HTTPS (SEOptimer: "Your page does not redirect to HTTPS") ---
-# InfinityFree serves %{HTTPS} differently; both common variants covered.
 <IfModule mod_rewrite.c>
 RewriteEngine On
 RewriteBase /
 
-# Force HTTPS (works on InfinityFree's OpenResty/Apache hybrid)
+# --- Force HTTPS (works on InfinityFree's OpenResty/Apache hybrid) ---
 RewriteCond %{HTTPS} !=on [OR]
 RewriteCond %{HTTP:X-Forwarded-Proto} =http
 RewriteRule ^ https://bytcleaners.wuaze.com%{REQUEST_URI} [L,R=301]
 
-# --- SPA fallback: send all unknown routes to index.html (React Router) ---
-RewriteRule ^index\.html$ - [L]
+# --- /index.html -> / (duplicate-home fix; THE_REQUEST guard prevents loops) ---
+RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+RewriteRule ^index\.html$ / [L,R=301]
+
+# --- SPA fallback: send all unknown routes to index.html (React Router).
+#     Static files (robots.txt, sitemap.xml, /assets/*) are matched first and
+#     skipped by the !-f / !-d conditions.
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule . /index.html [L]

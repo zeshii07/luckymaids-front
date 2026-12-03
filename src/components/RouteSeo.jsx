@@ -45,6 +45,10 @@ const ORG_SCHEMA = {
 
 export default function RouteSeo() {
   const { pathname } = useLocation();
+  // Canonical always points to the trailing-slash form of the current path
+  // (matches sitemap.xml URLs). No server redirect needed — Google treats
+  // the canonical as the master URL, so both /about-us and /about-us/
+  // consolidate onto /about-us/ without an extra network hop.
   const canonicalPath = pathname === "/" ? "/" : `${pathname.replace(/\/+$/, "")}/`;
   const canonicalUrl = `${SITE_URL}${canonicalPath}`;
   const isNoIndex = noIndexPaths.has(pathname);
